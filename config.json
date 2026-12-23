@@ -1,0 +1,20 @@
+{
+  "roi_points": [],
+  "water_hue_low": 75,
+  "water_hue_high": 140,
+  "water_saturation_low": 15,
+  "water_value_low": 20,
+  "water_pixel_ratio_min": 0.05,
+  "water_pixel_ratio_max": 0.85,
+  "high_water_percent": 70.0,
+  "critical_water_percent": 88.0,
+  "high_rise_percent_per_min": 8.0,
+  "critical_rise_percent_per_min": 18.0,
+  "obstruction_labels": ["bottle", "cup", "plastic bag", "bowl", "banana", "broccoli"],
+  "obstruction_confidence": 0.45,
+  "high_risk_score": 45,
+  "critical_risk_score": 70,
+  "trend_window_seconds": 30,
+  "alert_cooldown_seconds": 30,
+  "event_log": "data/events.csv"
+}
